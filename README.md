@@ -2,7 +2,7 @@
 
 ![LED matrix desk clock showing 14:27](images/render-1-hero.jpg)
 
-Code for a small desk clock: an ESP32-S3 SuperMini and a 32x8 MAX7219 LED matrix. It gets the time over Wi-Fi and has a small web page to manage it. The 3D-printed case is on MakerWorld.
+Code for a small desk clock: an ESP32-S3 SuperMini and a 32x8 MAX7219 LED matrix. It gets the time over Wi-Fi and has a small web page to manage it. The 3D-printed case is on MakerWorld: [aLED Matrix Desk Case](https://makerworld.com/en/models/3884718-aled-matrix-desk-case).
 
 ## What it does
 
@@ -16,6 +16,8 @@ Code for a small desk clock: an ESP32-S3 SuperMini and a 32x8 MAX7219 LED matrix
 |---|---|
 | ![Close-up of the lit face](images/render-2-closeup.jpg) | ![Front view on a light background](images/render-3-studio.jpg) |
 | ![Back view with the USB-C opening](images/render-4-back.jpg) | ![Exploded view of the case, LED matrix and ESP32](images/render-5-exploded.jpg) |
+
+Print files and photos of the real clock: [aLED Matrix Desk Case on MakerWorld](https://makerworld.com/en/models/3884718-aled-matrix-desk-case).
 
 These are 3D renders. The LED matrix and the ESP32 in the exploded view are simplified.
 
@@ -46,4 +48,4 @@ If the text is mirrored or garbled, change `FC16_HW` to `GENERIC_HW` in the sket
 
 ## License
 
-The code in this repository is under the [MIT License](LICENSE). The case files on MakerWorld have their own license.
+The code in this repository is under the [MIT License](LICENSE). The [case files on MakerWorld](https://makerworld.com/en/models/3884718-aled-matrix-desk-case) have their own license.
